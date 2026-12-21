@@ -1,0 +1,4 @@
+#ulTasks li.done{
+    color: rgb(33 37 41 / 75%) ;
+    text-decoration : line-through;
+}
