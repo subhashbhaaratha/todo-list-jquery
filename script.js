@@ -1,9 +1,12 @@
 let ulTasks = $('#ulTasks') 
 let btnAdd = $('#btnAdd') 
-let btnClear = $('#btnClear') 
+let btnReset = $('#btnReset') 
 let inpNewTask = $('#inpNewTask') 
 
 function addItem(){
+    if(inpNewTask.val().trim() === ''){
+        return ;
+    }
     
     let listItem = $('<li>',{
         'class' : 'list-group-item',
@@ -22,4 +25,4 @@ inpNewTask.keypress((e)=>{
 })
 
 btnAdd.click(addItem)
-btnClear.click(()=>inpNewTask.val(''))
+btnReset.click(()=>inpNewTask.val(''))
